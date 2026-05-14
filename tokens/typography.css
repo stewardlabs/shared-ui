@@ -1,0 +1,19 @@
+/* ═══════════════════════════════════════════════
+   Steward Labs · Design System · Typography Tokens
+   ═══════════════════════════════════════════════ */
+
+/* Font @import url() 문은 CSS 스펙상 파일 최상단에 와야 합니다.
+   번들링 시 :root 블록 뒤에 오지 않도록, 폰트 로딩은 각 프로젝트의
+   global.css 또는 <link> 태그에서 처리합니다. */
+
+:root {
+  /* ── Shared (Display / Mono) ── */
+  --font-display: 'Outfit', 'Pretendard Variable', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Pretendard Variable', monospace;
+
+  /* ── Steward Labs Body (Serif) ── */
+  --sl-font-body: 'Source Serif 4', 'Noto Serif KR', serif;
+
+  /* ── Aethor Body (Sans-serif) ── */
+  --ae-font-body: 'Pretendard Variable', sans-serif;
+}

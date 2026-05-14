@@ -1,0 +1,37 @@
+/* ═══════════════════════════════════════════════
+   Steward Labs · Design System · Color Tokens
+   ═══════════════════════════════════════════════ */
+
+:root {
+  /* ── Steward Labs Palette ── */
+  --sl-deep-forest: #0B2B26;
+  --sl-steward-green: #1B6B5A;
+  --sl-vivid-teal: #2EC4A2;
+  --sl-glow-mint: #7DFCD4;
+  --sl-slate-900: #0F1729;
+  --sl-slate-700: #2A3654;
+  --sl-slate-400: #6B7A99;
+  --sl-slate-200: #C8D1E0;
+  --sl-off-white: #F4F7FA;
+  --sl-pure-white: #FFFFFF;
+  --sl-signal-amber: #F5A623;
+  --sl-alert-coral: #E8614D;
+
+  /* ── Aethor Palette ── */
+  --ae-void: #070B14;
+  --ae-deep: #0F1628;
+  --ae-mid: #1C2541;
+  --ae-glow: #00BFFF;
+  --ae-bright: #7DF3FF;
+  --ae-beam-blue: #60CFFF;
+  --ae-arc-violet: #8B5CF6;
+  --ae-spark-amber: #FF9F43;
+  --ae-slate-900: #0A0F1E;
+  --ae-slate-700: #1E2A45;
+  --ae-slate-400: #5B6B8A;
+  --ae-slate-200: #C0CBDB;
+  --ae-off-white: #F0F4F8;
+  --ae-pure-white: #FFFFFF;
+  --ae-signal-amber: #F5A623;
+  --ae-alert-coral: #E8614D;
+}
