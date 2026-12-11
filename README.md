@@ -14,13 +14,30 @@ stewardlabs.io, aethor.io 등 브랜드 웹사이트가 공유하는 색상·타
 - `tailwind-preset-aethor.js` — aethor.io용 Tailwind preset
 - `assets/` — 브랜드 워드마크 SVG
 
+## 공개 레포 — 넣을 수 있는 것
+
+이 레포는 public이다. **push가 곧 공개다** — main 머지가 아니라 브랜치 push 시점에 누구나
+볼 수 있다. 그래서 여기에는 공개해도 되는 것만 둔다.
+
+- 사이트가 배포로 공개하는 값·자산, 또는 공개를 수용한 브랜드 자산(사이트 출시 전 재파생 포함)만
+  둔다. 비밀값·내부 문서·미공개 제품 정보는 두지 않는다.
+- 서체 파일을 넣으면 그 라이선스 파일(SIL OFL 등)을 함께 둔다 — 재배포 조건이다. 재배포가
+  허용되지 않는 서체·이미지는 넣지 않는다.
+- 기계 게이트는 secret scanning·push protection(비밀값 패턴)뿐이고, 내용 판단은 PR 승인이 한다.
+  브랜치 push는 승인 전이므로 push 전에 위 조건을 스스로 확인한다.
+
+공개 전환의 근거는 `stewardlabs-git-cicd-strategy.md` 'CI/CD 파이프라인 > GitHub Actions 설정'의
+`shared-ui` 서브모듈 문단이다.
+
 ## 사용 (submodule)
 
-소비 레포에서:
+소비 레포에서 https URL로 참조한다 — Cloudflare Workers Builds가 https clone만 한다.
 
 ```bash
-git submodule add git@github.com:stewardlabs/shared-ui.git shared-ui
+git submodule add https://github.com/stewardlabs/shared-ui.git shared-ui
 ```
+
+소비 레포 CI는 자격 증명 없이 서브모듈을 받고, 기록된 커밋이 이 레포 `main`에 있는지 확인한다.
 
 CSS에서:
 
