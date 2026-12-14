@@ -2,21 +2,9 @@
    Steward Labs · Design System · Color Tokens
    ═══════════════════════════════════════════════ */
 
-:root {
-  /* ── Steward Labs Palette ── */
-  --sl-deep-forest: #0B2B26;
-  --sl-steward-green: #1B6B5A;
-  --sl-vivid-teal: #2EC4A2;
-  --sl-glow-mint: #7DFCD4;
-  --sl-slate-900: #0F1729;
-  --sl-slate-700: #2A3654;
-  --sl-slate-400: #6B7A99;
-  --sl-slate-200: #C8D1E0;
-  --sl-off-white: #F4F7FA;
-  --sl-pure-white: #FFFFFF;
-  --sl-signal-amber: #F5A623;
-  --sl-alert-coral: #E8614D;
+/* Steward Labs(stewardlabs.io) 토큰은 tokens/stewardlabs-web.css 에 있다 — 옛 그린 CI 팔레트는 걷었다. */
 
+:root {
   /* ── Aethor Palette ── */
   --ae-void: #070B14;
   --ae-deep: #0F1628;

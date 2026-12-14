@@ -11,9 +11,6 @@
   --font-display: 'Outfit', 'Pretendard Variable', sans-serif;
   --font-mono: 'JetBrains Mono', 'Pretendard Variable', monospace;
 
-  /* ── Steward Labs Body (Serif) ── */
-  --sl-font-body: 'Source Serif 4', 'Noto Serif KR', serif;
-
   /* ── Aethor Body (Sans-serif) ── */
   --ae-font-body: 'Pretendard Variable', sans-serif;
 }

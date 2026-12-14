@@ -8,11 +8,17 @@ stewardlabs.io, aethor.io 등 브랜드 웹사이트가 공유하는 색상·타
 
 ## 구성
 
-- `tokens/colors.css` — Steward Labs / Aethor 색상 팔레트 (CSS custom properties)
-- `tokens/typography.css` — 폰트 패밀리 토큰
-- `tailwind-preset-stewardlabs.js` — stewardlabs.io용 Tailwind preset
+- `tokens/stewardlabs-web.css` — stewardlabs.io 시각 토큰 전부(`--sl-*` — 색·서체·크기·간격·길이·모션).
+  정본은 STEWARD-DOCS `stewardlabs-web-brief.md` '웹 시각 사양'이고 이 파일은 그 파생물이다 — 값은 브리프를
+  먼저 고친다
+- `tailwind/stewardlabs-web.css` — stewardlabs.io용 Tailwind v4 테마. 기본 네임스페이스를 비우고 위 변수만
+  가리킨다
+- `assets/stewardlabs/` — stewardlabs.io가 쓰는 CI 로고(가로 락업 v3, 워드마크 단독, 심볼, 파비콘 컷). 정본
+  STEWARD-DOCS `brand/design-system-kit/assets/`와 바이트가 같은 사본이다 — 고칠 때는 정본을 먼저 고치고 다시
+  복사한다
+- `tokens/colors.css`·`tokens/typography.css` — Aethor 색상 팔레트(`--ae-*`)와 공유 서체 토큰
 - `tailwind-preset-aethor.js` — aethor.io용 Tailwind preset
-- `assets/` — 브랜드 워드마크 SVG
+- `assets/aethor-*.svg` — Aethor 워드마크
 
 ## 공개 레포 — 넣을 수 있는 것
 
