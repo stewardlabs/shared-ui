@@ -1,0 +1,43 @@
+{
+  "brief": "stewardlabs-web-brief.md",
+  "brief_commit": "1122da5ff7175bed2620dca891c0459116e09d44",
+  "brief_digest": "sha256:b2c2f7a817f3e14d",
+  "tokens_sha256": "b261d947aca11d067ffa38a3bd553e5c873de0be5a472e99bcae3b808ba32877",
+  "exemptions": [
+    {
+      "side": "token-only",
+      "key": "--sl-signature-dot-scale-from=0.4",
+      "reason": "브리프 '시그니처' 표의 '크기 0.4 → 1'에 있다. 추출기가 무단위 수를 타이포 절에서만 모아 잡지 못한다(visual_values 알려진 한계)"
+    },
+    {
+      "side": "brief-only",
+      "key": "unit:1.08em",
+      "reason": "타이포 표 'clamp(40px, 5vw, 64px) · 1.08 · −0.02em'의 단위 분배가 행간 1.08에 em을 붙인 값이다(visual_values 알려진 한계). 행간 토큰은 무단위 1.08"
+    },
+    {
+      "side": "brief-only",
+      "key": "unit:1.1em",
+      "reason": "모바일 EN Display '40px · 1.1 · −0.02em'의 단위 분배 값이다. 행간 토큰은 무단위 1.1"
+    },
+    {
+      "side": "brief-only",
+      "key": "unit:1.2em",
+      "reason": "Display KR·H2 '… · 1.2 · −0.02em/−0.012em'의 단위 분배 값이다. 행간 토큰은 무단위 1.2"
+    },
+    {
+      "side": "brief-only",
+      "key": "unit:10%",
+      "reason": "Teal 화면당 총량 10% 이하 — 사용 규칙이지 토큰 값이 아니다"
+    },
+    {
+      "side": "brief-only",
+      "key": "unit:20em",
+      "reason": "H2 최대 폭 범위 '20~22em'의 앞 수다. 토큰은 4단계 보드가 쓴 22em을 택했다"
+    },
+    {
+      "side": "brief-only",
+      "key": "unit:34em",
+      "reason": "본문 최대 폭 범위 '34~36em'의 앞 수다. 토큰은 4단계 보드가 쓴 36em을 택했다"
+    }
+  ]
+}

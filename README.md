@@ -9,8 +9,11 @@ stewardlabs.io, aethor.io 등 브랜드 웹사이트가 공유하는 색상·타
 ## 구성
 
 - `tokens/stewardlabs-web.css` — stewardlabs.io 시각 토큰 전부(`--sl-*` — 색·서체·크기·간격·길이·모션).
-  정본은 STEWARD-DOCS `stewardlabs-web-brief.md` '웹 시각 사양'이고 이 파일은 그 파생물이다 — 값은 브리프를
-  먼저 고친다
+  정본은 STEWARD-DOCS `stewardlabs-web-brief.md` '웹 시각 사양'이고 이 파일은 그 파생물이다. 브리프에 없는 값을
+  먼저 더할 수 있지만(코드 선행), 같은 작업에서 브리프 역반영을 머지하고 아래 증명을 다시 찍어야 사이트가 받는다
+- `tokens/stewardlabs-web.brief-stamp.json` — 위 토큰과 브리프의 양방향 대조 증명(브리프 커밋·값 지문·토큰
+  파일 sha256·면제와 사유). config `finalize-frontend-brief/scripts/check_web_tokens.py --write`로만 갱신하고,
+  면제만 손으로 쓴다. 사이트 CI는 토큰 sha256이 이 증명과 같은지 본다 — 토큰 파일은 주석만 바꿔도 다시 찍는다
 - `tailwind/stewardlabs-web.css` — stewardlabs.io용 Tailwind v4 테마. 기본 네임스페이스를 비우고 위 변수만
   가리킨다
 - `assets/stewardlabs/` — stewardlabs.io가 쓰는 CI 로고(가로 락업 v3, 워드마크 단독, 심볼, 파비콘 컷). 정본
