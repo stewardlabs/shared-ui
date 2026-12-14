@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Steward Labs mark — canonical construction: arcs concentric on origin dot,
+       R.outer = 2 x R.inner (40:20), W.outer = 1/2 x W.inner, spans 160/95 deg,
+       axis -58 deg. Never redraw, only scale. IP owned by Steward Labs Inc. -->
+  <circle cx="39" cy="65.5" r="7" fill="#14615E"/>
+  <path d="M23.7 52.6 A20 20 0 0 1 57.8 72.3" fill="none" stroke="#22262A" stroke-width="9" stroke-linecap="round"/>
+  <path d="M28.7 26.9 A40 40 0 0 1 78.4 58.6" fill="none" stroke="#22262A" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

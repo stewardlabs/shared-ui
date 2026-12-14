@@ -1,0 +1,144 @@
+/* Copyright © 2026 Steward Labs. All rights reserved.
+ *
+ * stewardlabs.io 시각 토큰 — 값의 단일 출처(사이트 코드는 이 변수만 쓴다).
+ *
+ * 정본은 STEWARD-DOCS `stewardlabs-web-brief.md` '웹 시각 사양'이고 이 파일은 그 파생물이다(프론트엔드
+ * 방법론 '5단계 — 구현': 색·타이포·간격 값은 코드에 직접 쓰지 않고 shared-ui를 경유한다). 값을 바꾸거나
+ * 더할 때는 브리프를 먼저 고친다 — 이 파일이 브리프를 앞서면 역반영 누락이 신호 없이 남는다. 브리프 값
+ * 집합과의 양방향 대조는 config `claude/skills/finalize-frontend-brief/scripts/visual_values.py`로 뽑은
+ * 값과 이 파일을 맞춰 본다(명령은 이 파일을 더한 PR 본문).
+ *
+ * 왜 `:root` 변수 파일을 Tailwind 테마와 따로 두는가: Tailwind v4 `@theme`는 기본적으로 유틸리티가 쓴
+ * 변수만 CSS로 낸다. 손으로 쓴 CSS·keyframes가 `var()`로만 참조하는 값(시그니처 시간 등)은 빠질 수 있다.
+ * 이 파일은 Tailwind와 무관하게 항상 전부 나온다. 테마(`tailwind/stewardlabs-web.css`)는 이 변수를
+ * 가리키기만 한다.
+ *
+ * 접두 `--sl-`는 Aethor 팔레트(`colors.css`의 `--ae-*`)와 한 문서에 공존해도 겹치지 않게 한다.
+ * 서체 식별자는 셀프호스팅 패키지가 등록하는 패밀리 이름이다(@fontsource-variable/*, pretendard) —
+ * 서체 자체는 브리프의 Instrument Sans·Pretendard·Source Serif 4·Noto Serif KR과 같다.
+ */
+
+:root {
+  /* ── 색 (브리프 '컬러') ── */
+  --sl-color-ink: #22262A;
+  --sl-color-ivory: #F7F4EE;
+  --sl-color-teal: #14615E;
+  --sl-color-teal-hover: #0F4E4B;
+  --sl-color-teal-on-dark: #4CA8A2;
+  --sl-color-slate-web: #5A626D;
+  --sl-color-slate: #6E7681; /* 큰 글자 전용 — 본문 크기 텍스트에는 대비 미달 */
+  --sl-color-line: #E2DDD1;
+  --sl-color-on-ink-body: #D8D4CB;
+  --sl-color-on-ink-muted: #9AA1AB;
+  --sl-color-signal-amber: #8F5E0E;
+  --sl-color-signal-amber-graphic: #F5A623; /* 그래픽 전용 */
+  --sl-color-signal-coral: #B23A28;
+  --sl-color-signal-coral-graphic: #E8614D; /* 그래픽 전용 */
+
+  /* ── 서체 (브리프 '타이포그래피' 서체 스택) ── */
+  --sl-font-sans-en: 'Instrument Sans Variable', 'Pretendard Variable', sans-serif;
+  --sl-font-sans-ko: 'Pretendard Variable', 'Instrument Sans Variable', sans-serif;
+  --sl-font-serif-en: 'Source Serif 4 Variable', Georgia, serif;
+  --sl-font-serif-ko: 'Noto Serif KR Variable', 'Source Serif 4 Variable', Georgia, serif;
+
+  --sl-weight-regular: 400;
+  --sl-weight-medium: 500;
+  --sl-weight-semibold: 600;
+  --sl-weight-display: 660; /* 워드마크 "Steward"와 같은 인스턴스 — 가변 폰트 필수 */
+
+  /* ── 크기 — 7단계 + 모바일 히어로 둘. 임의 크기를 더하지 않는다 ── */
+  --sl-text-rail: 12.5px;      /* 레일 라벨, 상태·계획 태그 */
+  --sl-text-ui: 14px;          /* 내비, 소제목, 푸터, 언어 선택기 */
+  --sl-text-link: 15px;        /* 본문 밖 링크 */
+  --sl-text-body: 18px;        /* 읽는 글 */
+  --sl-text-tagline-mobile: 19px;
+  --sl-text-tagline: 22px;
+  --sl-text-h2: 40px;
+  --sl-text-display-mobile: 40px;
+  --sl-text-display: 64px;
+  --sl-text-display-fluid: clamp(40px, 5vw, 64px); /* EN 데스크탑 명제 */
+
+  /* ── 행간 ── */
+  --sl-leading-display: 1.08;
+  --sl-leading-display-mobile: 1.1;
+  --sl-leading-tight: 1.2;      /* H2, KR 명제 */
+  --sl-leading-tagline: 1.4;
+  --sl-leading-tagline-mobile: 1.45;
+  --sl-leading-tagline-ko: 1.5;
+  --sl-leading-meta: 1.6;       /* 푸터 정보 줄, 태그 */
+  --sl-leading-body: 1.7;
+
+  /* ── 자간 ── */
+  --sl-tracking-display: -0.02em;
+  --sl-tracking-h2: -0.012em;
+  --sl-tracking-rail: 0.08em;
+
+  /* ── 문단 폭 ── */
+  --sl-measure-display: 15em;
+  --sl-measure-h2: 22em;
+  --sl-measure-body: 36em;
+
+  /* ── 간격 — 8pt 기조 + 4pt 단계, 광학 정렬 값(브리프 '레이아웃·간격') ── */
+  --sl-space-2: 2px;     /* 포커스 외곽선 간격 */
+  --sl-space-3: 3px;     /* 링크 밑줄 간격 */
+  --sl-space-4: 4px;     /* 태그 안쪽 위아래 여백에만 */
+  --sl-space-8: 8px;
+  --sl-space-10: 10px;   /* 레일 라벨을 제목 첫 줄에 맞춰 내림, 모바일 심볼 광학 정렬 */
+  --sl-space-12: 12px;
+  --sl-space-14: 14px;   /* 데스크탑 심볼 광학 정렬 */
+  --sl-space-16: 16px;
+  --sl-space-20: 20px;
+  --sl-space-24: 24px;
+  --sl-space-28: 28px;
+  --sl-space-32: 32px;
+  --sl-space-36: 36px;
+  --sl-space-48: 48px;
+  --sl-space-56: 56px;
+  --sl-space-64: 64px;
+  --sl-space-72: 72px;
+  --sl-space-104: 104px;
+  --sl-space-112: 112px;
+  --sl-space-120: 120px;
+  --sl-space-152: 152px;
+  --sl-space-168: 168px;
+
+  /* ── 길이 ── */
+  --sl-gutter: clamp(20px, 5vw, 64px);
+  --sl-gutter-mobile: 24px;
+  --sl-content-max: 1120px;
+  --sl-rail: 200px;
+  --sl-column-min: 560px;
+  --sl-header-height: 88px;
+  --sl-header-height-mobile: 64px;
+  --sl-touch: 44px;
+  --sl-symbol: 120px;
+  --sl-symbol-mobile: 88px;
+  --sl-lockup-header: 28px;
+  --sl-lockup-header-mobile: 22px;
+  --sl-lockup-footer: 22px;
+  --sl-icon-globe: 16px;
+  --sl-icon-chevron: 14px;
+  --sl-icon-menu: 22px;
+  --sl-hairline: 1px;    /* 가로선, 태그 테두리, 링크 밑줄 굵기 */
+  --sl-focus-ring: 2px;
+
+  /* ── 코너 ── */
+  --sl-radius-button: 3px;
+  --sl-radius-pill: 999px;
+
+  /* ── 배치 경계 — 이 값 미만이 모바일 배치(브리프 '모바일 배치 경계').
+     CSS 변수는 미디어 쿼리에 쓸 수 없어 사이트의 @media 는 같은 리터럴을 쓰고, 사이트 린트가 그
+     리터럴이 이 값과 같은지 본다. ── */
+  --sl-breakpoint-desktop: 900px;
+
+  /* ── 모션 (브리프 '시그니처'·'모션') ── */
+  --sl-ease: cubic-bezier(.2, 0, 0, 1);
+  --sl-duration-micro: 200ms;                 /* 헤더 로고 인계 */
+  --sl-signature-dot-duration: 0.45s;
+  --sl-signature-inner-duration: 0.675s;
+  --sl-signature-inner-delay: 0.45s;
+  --sl-signature-outer-duration: 0.9s;
+  --sl-signature-outer-delay: 0.975s;
+  --sl-signature-total: 1.875s;
+  --sl-signature-dot-scale-from: 0.4;
+}

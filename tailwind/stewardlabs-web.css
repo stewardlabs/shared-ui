@@ -1,0 +1,93 @@
+/* Copyright © 2026 Steward Labs. All rights reserved.
+ *
+ * stewardlabs.io Tailwind v4 테마 — `tokens/stewardlabs-web.css`의 변수만 가리킨다.
+ *
+ * 쓰는 법(사이트 global.css):
+ *   @import "<shared-ui>/tokens/stewardlabs-web.css";
+ *   @import "tailwindcss";
+ *   @import "<shared-ui>/tailwind/stewardlabs-web.css";
+ *
+ * 불변 조건: 각 네임스페이스를 `initial`로 비운 뒤 토큰만 매핑한다. 그래서 쓸 수 있는 유틸리티 집합이 곧
+ * 브리프 값 집합이다 — Tailwind 기본 팔레트·크기·간격(`bg-blue-500`, `p-13` 등)은 CSS가 나오지 않는다.
+ * 키 없는 유틸리티는 오류 없이 무시되므로, 사이트는 이 파일의 키 밖 유틸리티를 린트로 막는다.
+ * `inline`은 유틸리티가 `var(--sl-…)`를 그대로 참조하게 한다(값을 두 곳에 복제하지 않는다).
+ *
+ * 값은 여기서 정하지 않는다 — 정본은 STEWARD-DOCS `stewardlabs-web-brief.md` → `tokens/stewardlabs-web.css`.
+ */
+
+@theme inline {
+  --color-*: initial;
+  --color-ink: var(--sl-color-ink);
+  --color-ivory: var(--sl-color-ivory);
+  --color-teal: var(--sl-color-teal);
+  --color-teal-hover: var(--sl-color-teal-hover);
+  --color-teal-on-dark: var(--sl-color-teal-on-dark);
+  --color-slate-web: var(--sl-color-slate-web);
+  --color-slate: var(--sl-color-slate);
+  --color-line: var(--sl-color-line);
+  --color-on-ink-body: var(--sl-color-on-ink-body);
+  --color-on-ink-muted: var(--sl-color-on-ink-muted);
+  --color-signal-amber: var(--sl-color-signal-amber);
+  --color-signal-amber-graphic: var(--sl-color-signal-amber-graphic);
+  --color-signal-coral: var(--sl-color-signal-coral);
+  --color-signal-coral-graphic: var(--sl-color-signal-coral-graphic);
+
+  --font-*: initial;
+  --font-sans-en: var(--sl-font-sans-en);
+  --font-sans-ko: var(--sl-font-sans-ko);
+  --font-serif-en: var(--sl-font-serif-en);
+  --font-serif-ko: var(--sl-font-serif-ko);
+
+  --font-weight-*: initial;
+  --font-weight-regular: var(--sl-weight-regular);
+  --font-weight-medium: var(--sl-weight-medium);
+  --font-weight-semibold: var(--sl-weight-semibold);
+  --font-weight-display: var(--sl-weight-display);
+
+  --text-*: initial;
+  --text-rail: var(--sl-text-rail);
+  --text-ui: var(--sl-text-ui);
+  --text-link: var(--sl-text-link);
+  --text-body: var(--sl-text-body);
+  --text-tagline-mobile: var(--sl-text-tagline-mobile);
+  --text-tagline: var(--sl-text-tagline);
+  --text-h2: var(--sl-text-h2);
+  --text-display-mobile: var(--sl-text-display-mobile);
+  --text-display: var(--sl-text-display);
+
+  --leading-*: initial;
+  --leading-display: var(--sl-leading-display);
+  --leading-display-mobile: var(--sl-leading-display-mobile);
+  --leading-tight: var(--sl-leading-tight);
+  --leading-tagline: var(--sl-leading-tagline);
+  --leading-tagline-mobile: var(--sl-leading-tagline-mobile);
+  --leading-tagline-ko: var(--sl-leading-tagline-ko);
+  --leading-meta: var(--sl-leading-meta);
+  --leading-body: var(--sl-leading-body);
+
+  --tracking-*: initial;
+  --tracking-display: var(--sl-tracking-display);
+  --tracking-h2: var(--sl-tracking-h2);
+  --tracking-rail: var(--sl-tracking-rail);
+
+  --radius-*: initial;
+  --radius-button: var(--sl-radius-button);
+  --radius-pill: var(--sl-radius-pill);
+
+  /* 반응형 변형(`md:` 등)은 두지 않는다 — Tailwind 는 브레이크포인트를 미디어 쿼리에 그대로 쓰는데 CSS 변수는
+     미디어 쿼리에 쓸 수 없어 `var()`로 가리킬 수 없고, 리터럴을 여기 다시 적으면 값이 두 곳이 된다. 배치 경계는
+     사이트 CSS 의 `@media`가 토큰 `--sl-breakpoint-desktop`과 같은 리터럴로 쓰고, 사이트 린트가 그 일치를 본다. */
+  --breakpoint-*: initial;
+
+  --ease-*: initial;
+  --ease-sl: var(--sl-ease);
+
+  --animate-*: initial;
+  --shadow-*: initial;
+  --inset-shadow-*: initial;
+  --drop-shadow-*: initial;
+  --blur-*: initial;
+  --perspective-*: initial;
+  --aspect-*: initial;
+  --container-*: initial;
+}
