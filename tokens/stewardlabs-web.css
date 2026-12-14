@@ -3,10 +3,14 @@
  * stewardlabs.io 시각 토큰 — 값의 단일 출처(사이트 코드는 이 변수만 쓴다).
  *
  * 정본은 STEWARD-DOCS `stewardlabs-web-brief.md` '웹 시각 사양'이고 이 파일은 그 파생물이다(프론트엔드
- * 방법론 '5단계 — 구현': 색·타이포·간격 값은 코드에 직접 쓰지 않고 shared-ui를 경유한다). 값을 바꾸거나
- * 더할 때는 브리프를 먼저 고친다 — 이 파일이 브리프를 앞서면 역반영 누락이 신호 없이 남는다. 브리프 값
- * 집합과의 양방향 대조는 config `claude/skills/finalize-frontend-brief/scripts/visual_values.py`로 뽑은
- * 값과 이 파일을 맞춰 본다(명령은 이 파일을 더한 PR 본문).
+ * 방법론 '5단계 — 구현': 색·타이포·간격 값은 코드에 직접 쓰지 않고 shared-ui를 경유한다).
+ *
+ * 브리프 값 집합과의 양방향 대조(검증 계층 1 ⓓ)는 config `finalize-frontend-brief/scripts/check_web_tokens.py`가
+ * 하고, 통과한 쌍을 옆 파일 `stewardlabs-web.brief-stamp.json`(브리프 커밋·값 지문·이 파일의 sha256·면제)에
+ * 기록한다. 사이트 CI는 이 파일의 sha256이 그 증명과 같은지 본다 — 이 파일을 바꾸면(주석 한 줄도) 증명을
+ * 다시 찍어야 사이트가 서브모듈을 올릴 수 있다. 증명은 docs에 머지된 브리프로만 찍히므로, 브리프에 없는 값을
+ * 여기에 먼저 더하면(코드 선행) 같은 작업에서 브리프 역반영을 머지해야 통과한다. 명령과 순서의 정본은
+ * STEWARD-DOCS `stewardlabs-test-methodology.md` '웹사이트 — 검증됨 > 두 번째 적용 — stewardlabs.io'.
  *
  * 왜 `:root` 변수 파일을 Tailwind 테마와 따로 두는가: Tailwind v4 `@theme`는 기본적으로 유틸리티가 쓴
  * 변수만 CSS로 낸다. 손으로 쓴 CSS·keyframes가 `var()`로만 참조하는 값(시그니처 시간 등)은 빠질 수 있다.
