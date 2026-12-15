@@ -18,8 +18,10 @@
  * 가리키기만 한다.
  *
  * 접두 `--sl-`는 Aethor 팔레트(`colors.css`의 `--ae-*`)와 한 문서에 공존해도 겹치지 않게 한다.
- * 서체 식별자는 셀프호스팅 패키지가 등록하는 패밀리 이름이다(@fontsource-variable/*, pretendard) —
- * 서체 자체는 브리프의 Instrument Sans·Pretendard·Source Serif 4·Noto Serif KR과 같다.
+ * 서체 식별자는 셀프호스팅 패키지가 등록하는 패밀리 이름이다(@fontsource-variable/*, @fontsource/noto-serif-kr,
+ * pretendard) — 서체 자체는 브리프의 Instrument Sans·Pretendard·Source Serif 4·Noto Serif KR과 같다. Noto Serif KR만
+ * 정적 400 컷이라 이름에 "Variable"이 없다(KR 본문 한 웨이트에만 쓰여 가변이 필요 없고 조각이 절반 남짓이다 —
+ * 근거와 측정은 web `src/styles/global.css` 머리 주석).
  */
 
 :root {
@@ -43,7 +45,7 @@
   --sl-font-sans-en: 'Instrument Sans Variable', 'Pretendard Variable', sans-serif;
   --sl-font-sans-ko: 'Pretendard Variable', 'Instrument Sans Variable', sans-serif;
   --sl-font-serif-en: 'Source Serif 4 Variable', Georgia, serif;
-  --sl-font-serif-ko: 'Noto Serif KR Variable', 'Source Serif 4 Variable', Georgia, serif;
+  --sl-font-serif-ko: 'Noto Serif KR', 'Source Serif 4 Variable', Georgia, serif;
 
   --sl-weight-regular: 400;
   --sl-weight-medium: 500;
