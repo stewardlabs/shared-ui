@@ -1,8 +1,8 @@
 {
   "brief": "stewardlabs-web-brief.md",
-  "brief_commit": "130b50dd5fb1c566407583ef345c1d4eaaddefe1",
-  "brief_digest": "sha256:b2c2f7a817f3e14d",
-  "tokens_sha256": "fa843525dad9a9ad76a33fb91e4b85ee4fd8a0d73709b72ff2a9ba05346351ff",
+  "brief_commit": "1c756ced01ed54e15ffef273622820c97b77c949",
+  "brief_digest": "sha256:1a8c07126c6cdc19",
+  "tokens_sha256": "98ca544ee330d7e50b0b84f14367cfe7f90ea97b0b95e119e9a3e57ca4d98205",
   "exemptions": [
     {
       "side": "token-only",
