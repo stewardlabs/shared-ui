@@ -9,8 +9,10 @@ stewardlabs.io, aethor.io 등 브랜드 웹사이트가 공유하는 색상·타
 ## 구성
 
 - `tokens/stewardlabs-web.css` — stewardlabs.io 시각 토큰 전부(`--sl-*` — 색·서체·크기·간격·길이·모션).
-  정본은 STEWARD-DOCS `stewardlabs-web-brief.md` '웹 시각 사양'이고 이 파일은 그 파생물이다. 브리프에 없는 값을
-  먼저 더할 수 있지만(코드 선행), 같은 작업에서 브리프 역반영을 머지하고 아래 증명을 다시 찍어야 사이트가 받는다
+  정본은 STEWARD-DOCS `stewardlabs-web-brief.md` '웹 시각 사양'이고 이 파일은 그 파생물이다. 값을 바꿀 때 머지는
+  여기가 먼저다 — 이 파일(필요하면 아래 증명의 면제도)을 `main`에 머지하고, 같은 작업에서 브리프 PR이 그 커밋을
+  핀으로 가리켜 대조를 통과한 뒤, 아래 증명을 다시 찍어야 사이트가 받는다. 증명을 찍기 전의 `main`은 사이트가 받을
+  수 없는 중간 상태이므로 그 작업에서 끝까지 닫는다
 - `tokens/stewardlabs-web.brief-stamp.json` — 위 토큰과 브리프의 양방향 대조 증명(브리프 커밋·값 지문·토큰
   파일 sha256·면제와 사유). config `finalize-frontend-brief/scripts/check_web_tokens.py --write`로만 갱신하고,
   면제만 손으로 쓴다. 사이트 CI는 토큰 sha256이 이 증명과 같은지 본다 — 토큰 파일은 주석만 바꿔도 다시 찍는다
